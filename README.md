@@ -1,4 +1,4 @@
 ## i'm obobobbboo
-> My Discord `@litepy_`
+> My Discord `@wannu_py`
 
 I'm a mod developer for Terraria and Minecraft Bedrock, and I also actually make mods for other games too. 
